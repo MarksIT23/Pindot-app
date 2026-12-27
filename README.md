@@ -1,6 +1,6 @@
 # Pindot
 
-An auto clicker and key presser for Windows. *Pindot* is Filipino for "press", which is all it does, very patiently.
+An auto clicker and key presser for Windows. *Pindot* is Filipino for "press", which is all it does, hahaha!
 
 ![Pindot holding down E and Left Shift](screenshot.png)
 
